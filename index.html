@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Seungjae Shin, Staff Research Engineer at Qualcomm AI Research. Research on model compression and efficient inference, publications, and patents.">
+  <meta name="author" content="Seungjae Shin">
+  <link rel="canonical" href="https://sjshin-ai.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Seungjae Shin | Research &amp; publications">
+  <meta property="og:description" content="Staff Research Engineer at Qualcomm AI Research working on model compression and efficient inference.">
+  <meta property="og:url" content="https://sjshin-ai.github.io/">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://sjshin-ai.github.io/",
+  "name": "Seungjae Shin | Research & publications",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://sjshin-ai.github.io/#profile",
+    "url": "https://sjshin-ai.github.io/",
+    "name": "Seungjae Shin",
+    "jobTitle": "Staff Research Engineer",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Qualcomm AI Research"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "KAIST"
+    },
+    "sameAs": [
+      "https://scholar.google.com/citations?user=jaKprCgAAAAJ"
+    ]
+  }
+}
+  </script>
+  <title>Seungjae Shin | Research &amp; publications</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#profile">Skip to content</a>
+  <header class="topbar">
+    <div class="wrap bar-inner">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu <span aria-hidden="true">☰</span></button>
+      <nav id="site-nav" aria-label="Main">
+        <a href="#profile">Profile</a>
+        <a href="#publications">Publications</a>
+        <a href="#background">Background</a>
+        <a href="#patents">Patents</a>
+        <a href="#activities">Honors &amp; service</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="profile wrap" id="profile" aria-labelledby="profile-name">
+      <div class="identity">
+        <h1 id="profile-name">Seungjae Shin</h1>
+        <p class="affiliation"><span class="role">Staff Research Engineer</span><br>Qualcomm AI Research</p>
+        <div class="contact" aria-label="Contact and profiles"><a href="mailto:tmdwo0910@gmail.com" title="tmdwo0910@gmail.com">Email</a><a href="https://scholar.google.com/citations?user=jaKprCgAAAAJ">Google Scholar</a></div>
+      </div>
+      <div class="bio">
+        <h2>Research</h2>
+        <p class="prose">I aim to push the frontier of efficient inference by tackling the bottlenecks that limit what AI systems can do in practice. My work on model compression and inference optimization spans edge devices and large-scale data centers, with a focus on preserving the capabilities users rely on.</p>
+        <p class="prose">I earned my B.S., M.S., and Ph.D. in Industrial and Systems Engineering at KAIST, where Prof. Il-Chul Moon advised my graduate research. My doctoral work focused on dataset distillation, data selection, and generalization under distribution shifts.</p>
+      </div>
+    </section>
+    
+    <section id="publications" class="shelf" aria-labelledby="publications-heading">
+      <div class="wrap">
+        <div class="pub-heading">
+          <h2 id="publications-heading">Publications</h2>
+          <div class="pub-controls" role="group" aria-label="Publication view" hidden>
+            <button type="button" aria-pressed="false" aria-controls="selected-works">Selected <span class="pub-count">8</span></button><button type="button" aria-pressed="false" aria-controls="published-works">Published <span class="pub-count">21</span></button><button type="button" aria-pressed="false" aria-controls="preprints">Preprints <span class="pub-count">3</span></button>
+          </div>
+        </div>
+        <p class="pub-note"><span><sup>*</sup> Equal contribution (co-first authors)</span><span><sup>†</sup> Corresponding author</span></p>
+        
+        <section id="selected-works" class="pub-panel" aria-labelledby="selected-works-heading">
+          <h3 class="pub-panel-heading" id="selected-works-heading">Selected work</h3>
+          
+    <article class="pub-featured-row" id="selected-paper-sabre">
+      <div class="pub-figure"><img src="assets/sabre.webp" alt="Equal-length errors have the same cost on circular contours. On SABRE’s elliptical contours, the error along the score direction costs more." width="720" height="300" decoding="async"></div>
+      <div class="pub-copy">
+        <p class="pub-venue">SABRE<span class="pub-separator"> · </span>ICLR · 2027</p>
+        <h4 class="pub-title">Not All Reconstruction Errors Matter: Score-Guided Block-wise Reconstruction for Low-Bit LLM Quantization</h4>
+        <p class="pub-authors"><span class="author">Junhan Kim<sup>*</sup>,</span> <span class="author"><strong>Seungjae Shin</strong><sup>*†</sup>,</span> <span class="author">Jeongin Bae<sup>*</sup>,</span> <span class="author">Vinnam Kim,</span> <span class="author">Jaeseong You,</span> <span class="author">and An Chen</span></p>
+        <p class="pub-summary">SABRE uses gradients from the full-precision model to penalize quantization errors most likely to change its predictions. This adds no computation at inference time.</p>
+        <div class="pub-links"><a href="https://openreview.net/pdf?id=jYLRArW7rw" aria-label="SABRE paper (PDF)">PDF</a><a href="https://openreview.net/forum?id=jYLRArW7rw" aria-label="SABRE on OpenReview">OpenReview</a></div>
+      </div>
+    </article>
+    <article class="pub-featured-row" id="selected-paper-unifying-block-wise-ptq-and-distillation-based-qat-for-progressive-quantization-toward-2-bit-instruction-tuned-llms">
+      <div class="pub-figure"><img src="assets/upq.webp" alt="Blue mosaics with progressively fewer tonal levels represent quantization." width="720" height="300" loading="lazy" decoding="async"></div>
+      <div class="pub-copy">
+        <p class="pub-venue">UPQ<span class="pub-separator"> · </span>arXiv preprint · 2025</p>
+        <h4 class="pub-title">Unifying Block-wise PTQ and Distillation-based QAT for Progressive Quantization toward 2-bit Instruction-Tuned LLMs</h4>
+        <p class="pub-authors"><span class="author">Jung Hyun Lee<sup>*</sup>,</span> <span class="author"><strong>Seungjae Shin</strong><sup>*</sup>,</span> <span class="author">Vinnam Kim<sup>*</sup>,</span> <span class="author">Jaeseong You,</span> <span class="author">and An Chen</span></p>
+        <p class="pub-summary">At 2 bits per weight, distilling the original Llama 3.2 3B Instruct model raised IFEval from 20.51 to 45.19 compared with next-token training on the same 5B tokens.</p>
+        <div class="pub-links"><a href="https://arxiv.org/abs/2506.09104" aria-label="Preprint for Unifying Block-wise PTQ and Distillation-based QAT for Progressive Quantization toward 2-bit Instruction-Tuned LLMs">Preprint</a></div>
+      </div>
+    </article>
+    <article class="pub-featured-row" id="selected-paper-unknown-domain-inconsistency-minimization-for-domain-generalization">
+      <div class="pub-figure"><img src="assets/udim.webp" alt="One sailboat appears in three different visual domains." width="720" height="300" loading="lazy" decoding="async"></div>
+      <div class="pub-copy">
+        <p class="pub-venue">UDIM<span class="pub-separator"> · </span>ICLR · 2024</p>
+        <h4 class="pub-title">Unknown Domain Inconsistency Minimization for Domain Generalization</h4>
+        <p class="pub-authors"><span class="author"><strong>Seungjae Shin</strong><sup>*</sup>,</span> <span class="author">HeeSun Bae<sup>*</sup>,</span> <span class="author">Byeonghu Na,</span> <span class="author">Yoon-Yeong Kim,</span> <span class="author">and Il-Chul Moon</span></p>
+        <p class="pub-summary">We perturb training examples to simulate an unseen domain, then align how the loss changes in the original and perturbed domains.</p>
+        <div class="pub-links"><a href="https://proceedings.iclr.cc/paper_files/paper/2024/hash/c88d0c9bea6230b518ce71268c8e49e0-Abstract-Conference.html" aria-label="Paper for Unknown Domain Inconsistency Minimization for Domain Generalization">Paper</a><a href="https://github.com/aailabkaist/UDIM" aria-label="Code for Unknown Domain Inconsistency Minimization for Domain Generalization">Code</a></div>
+      </div>
+    </article>
+    <article class="pub-featured-row" id="selected-paper-frequency-domain-based-dataset-distillation">
+      <div class="pub-figure"><img src="assets/fred.webp" alt="A bird is decomposed into frequency bands and reconstructed from a smaller set." width="720" height="300" loading="lazy" decoding="async"></div>
+      <div class="pub-copy">
+        <p class="pub-venue">FreD<span class="pub-separator"> · </span>NeurIPS · 2023</p>
+        <h4 class="pub-title">Frequency Domain-based Dataset Distillation</h4>
+        <p class="pub-authors"><span class="author">Donghyeok Shin<sup>*</sup>,</span> <span class="author"><strong>Seungjae Shin</strong><sup>*</sup>,</span> <span class="author">and Il-Chul Moon</span></p>
+        <p class="pub-summary">We learn a compact set of frequency coefficients for each synthetic image, allowing a distilled dataset to hold more distinct examples under a fixed storage budget.</p>
+        <div class="pub-links"><a href="https://openreview.net/forum?id=NEawU0TgKG" aria-label="Paper for Frequency Domain-based Dataset Distillation">Paper</a><a href="https://github.com/sdh0818/FreD" aria-label="Code for Frequency Domain-based Dataset Distillation">Code</a></div>
+      </div>
+    </article>
+    <article class="pub-featured-row" id="selected-paper-loss-curvature-matching-for-dataset-selection-and-condensation">
+      <div class="pub-figure"><img src="assets/lcmat.webp" alt="Two layered surfaces share the same local curvature." width="720" height="300" loading="lazy" decoding="async"></div>
+      <div class="pub-copy">
+        <p class="pub-venue">LCMat<span class="pub-separator"> · </span>AISTATS · 2023</p>
+        <h4 class="pub-title">Loss-Curvature Matching for Dataset Selection and Condensation</h4>
+        <p class="pub-authors"><span class="author"><strong>Seungjae Shin</strong><sup>*</sup>,</span> <span class="author">Heesun Bae<sup>*</sup>,</span> <span class="author">Donghyeok Shin,</span> <span class="author">Weonyoung Joo,</span> <span class="author">and Il-Chul Moon</span></p>
+        <p class="pub-summary">We select or synthesize a small dataset whose local loss curvature matches that of the full training set.</p>
+        <div class="pub-links"><a href="https://proceedings.mlr.press/v206/shin23a.html" aria-label="Paper for Loss-Curvature Matching for Dataset Selection and Condensation">Paper</a><a href="https://github.com/SJShin-AI/LCMat" aria-label="Code for Loss-Curvature Matching for Dataset Selection and Condensation">Code</a></div>
+      </div>
+    </article>
+    <article class="pub-featured-row" id="selected-paper-evaluation-of-optimal-scene-time-interval-for-out-of-hospital-cardiac-arrest-using-a-deep-neural-network">
+      <div class="pub-figure"><img src="assets/scene-time.webp" alt="An ambulance at the scene beside a clock representing elapsed time." width="720" height="300" loading="lazy" decoding="async"></div>
+      <div class="pub-copy">
+        <p class="pub-venue">Scene time<span class="pub-separator"> · </span>American Journal of Emergency Medicine · 2023</p>
+        <h4 class="pub-title">Evaluation of Optimal Scene Time Interval for Out-of-hospital Cardiac Arrest Using a Deep Neural Network</h4>
+        <p class="pub-authors"><span class="author"><strong>Seung Jae Shin</strong><sup>*</sup>,</span> <span class="author">Hee Sun Bae<sup>*</sup>,</span> <span class="author">Hyung Jun Moon,</span> <span class="author">Gi Woon Kim,</span> <span class="author">Young Soon Cho,</span> <span class="author">Dong Wook Lee,</span> <span class="author">Dong Kil Jeong,</span> <span class="author">Hyun Joon Kim,</span> <span class="author">and Hyun Jung Lee</span></p>
+        <p class="pub-summary">We examined how predicted outcomes after out-of-hospital cardiac arrest vary with the time emergency crews spend on scene.</p>
+        <div class="pub-links"><a href="https://doi.org/10.1016/j.ajem.2022.10.011" aria-label="Paper for Evaluation of Optimal Scene Time Interval for Out-of-hospital Cardiac Arrest Using a Deep Neural Network">Paper</a></div>
+      </div>
+    </article>
+    <article class="pub-featured-row" id="selected-paper-from-noisy-prediction-to-true-label-noisy-prediction-calibration-via-generative-model">
+      <div class="pub-figure"><img src="assets/npc.webp" alt="Two fruit cards illustrate a noisy class prediction and its correction." width="720" height="300" loading="lazy" decoding="async"></div>
+      <div class="pub-copy">
+        <p class="pub-venue">NPC<span class="pub-separator"> · </span>ICML · 2022</p>
+        <h4 class="pub-title">From Noisy Prediction to True Label: Noisy Prediction Calibration via Generative Model</h4>
+        <p class="pub-authors"><span class="author">Heesun Bae<sup>*</sup>,</span> <span class="author"><strong>Seungjae Shin</strong><sup>*</sup>,</span> <span class="author">Byeonghu Na,</span> <span class="author">Joonho Jang,</span> <span class="author">Kyungwoo Song,</span> <span class="author">and Il-Chul Moon</span></p>
+        <p class="pub-summary">A generative model corrects the predictions of a classifier trained on noisy labels, without retraining the classifier.</p>
+        <div class="pub-links"><a href="https://proceedings.mlr.press/v162/bae22a.html" aria-label="Paper for From Noisy Prediction to True Label: Noisy Prediction Calibration via Generative Model">Paper</a><a href="https://github.com/BaeHeeSun/NPC" aria-label="Code for From Noisy Prediction to True Label: Noisy Prediction Calibration via Generative Model">Code</a></div>
+      </div>
+    </article>
+    <article class="pub-featured-row" id="selected-paper-neutralizing-gender-bias-in-word-embeddings-with-latent-disentanglement-and-counterfactual-generation">
+      <div class="pub-figure"><img src="assets/gender-bias.webp" alt="The same leaf appears on three prints, with stripes, on plain paper, and with dots." width="720" height="300" loading="lazy" decoding="async"></div>
+      <div class="pub-copy">
+        <p class="pub-venue">Findings of EMNLP · 2020</p>
+        <h4 class="pub-title">Neutralizing Gender Bias in Word Embeddings with Latent Disentanglement and Counterfactual Generation</h4>
+        <p class="pub-authors"><span class="author"><strong>Seungjae Shin</strong>,</span> <span class="author">Kyungwoo Song,</span> <span class="author">JoonHo Jang,</span> <span class="author">Hyemi Kim,</span> <span class="author">Weonyoung Joo,</span> <span class="author">and Il-Chul Moon</span></p>
+        <p class="pub-summary">We separate gender information from other aspects of a word’s meaning, then align its embedding with a counterfactual version to reduce gender bias while preserving semantics.</p>
+        <div class="pub-links"><a href="https://aclanthology.org/2020.findings-emnlp.280/" aria-label="Paper for Neutralizing Gender Bias in Word Embeddings with Latent Disentanglement and Counterfactual Generation">Paper</a></div>
+      </div>
+    </article>
+        </section>
+        <section id="published-works" class="pub-panel" aria-labelledby="published-works-heading">
+          <h3 class="pub-panel-heading" id="published-works-heading">Published work</h3>
+          
+        <div class="pub-year">
+          <h4 class="pub-year-heading">2027</h4>
+          <div class="pub-year-list">
+            <article class="pub-archive-row" id="paper-sabre">
+              <h5 class="pub-title">Not All Reconstruction Errors Matter: Score-Guided Block-wise Reconstruction for Low-Bit LLM Quantization</h5>
+              <p class="pub-authors"><span class="author">Junhan Kim<sup>*</sup>,</span> <span class="author"><strong>Seungjae Shin</strong><sup>*†</sup>,</span> <span class="author">Jeongin Bae<sup>*</sup>,</span> <span class="author">Vinnam Kim,</span> <span class="author">Jaeseong You,</span> <span class="author">and An Chen</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">ICLR, 2027</p>
+                <div class="pub-links"><a href="https://openreview.net/pdf?id=jYLRArW7rw" aria-label="SABRE paper (PDF)">PDF</a><a href="https://openreview.net/forum?id=jYLRArW7rw" aria-label="SABRE on OpenReview">OpenReview</a></div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="pub-year">
+          <h4 class="pub-year-heading">2026</h4>
+          <div class="pub-year-list">
+            <article class="pub-archive-row" id="paper-pivot-gradient-scaling-reducing-dwell-time-to-stabilize-extreme-low-bit-quantization-aware-training">
+              <h5 class="pub-title">Pivot Gradient Scaling: Reducing Dwell Time to Stabilize Extreme Low-Bit Quantization-aware Training</h5>
+              <p class="pub-authors"><span class="author">Vinnam Kim,</span> <span class="author">Junhan Kim,</span> <span class="author"><strong>Seungjae Shin</strong>,</span> <span class="author">Jung Hyun Lee,</span> <span class="author">Jaeseong You,</span> <span class="author">An Chen,</span> <span class="author">and Jungwook Choi</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">Findings of EMNLP, 2026</p>
+                <div class="pub-links"><a href="https://aclanthology.org/2026.findings-emnlp.1947/" aria-label="Paper for Pivot Gradient Scaling: Reducing Dwell Time to Stabilize Extreme Low-Bit Quantization-aware Training">Paper</a></div>
+              </div>
+            </article></div>
+        </div>
+        <div class="pub-year">
+          <h4 class="pub-year-heading">2025</h4>
+          <div class="pub-year-list">
+            <article class="pub-archive-row" id="paper-generalized-gumbel-softmax-gradient-estimator-for-generic-discrete-random-variables">
+              <h5 class="pub-title">Generalized Gumbel-Softmax Gradient Estimator for Generic Discrete Random Variables</h5>
+              <p class="pub-authors"><span class="author">Weonyoung Joo,</span> <span class="author">Dongjun Kim,</span> <span class="author"><strong>Seungjae Shin</strong>,</span> <span class="author">and Il-Chul Moon</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">Pattern Recognition Letters, 196:148–155, 2025</p>
+                <div class="pub-links"><a href="https://doi.org/10.1016/j.patrec.2025.05.024" aria-label="Paper for Generalized Gumbel-Softmax Gradient Estimator for Generic Discrete Random Variables">Paper</a></div>
+              </div>
+            </article>
+            <article class="pub-archive-row" id="paper-sequential-neural-joint-estimation-for-likelihood-free-inference">
+              <h5 class="pub-title">Sequential Neural Joint Estimation for Likelihood-Free Inference</h5>
+              <p class="pub-authors"><span class="author">Dongjun Kim,</span> <span class="author">Kyungwoo Song,</span> <span class="author"><strong>Seungjae Shin</strong>,</span> <span class="author">Wanmo Kang,</span> <span class="author">Il-Chul Moon,</span> <span class="author">and Weonyoung Joo</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">Journal of the Korean Statistical Society, 54(3):858–887, 2025</p>
+                <div class="pub-links"><a href="https://doi.org/10.1007/s42952-025-00323-5" aria-label="Paper for Sequential Neural Joint Estimation for Likelihood-Free Inference">Paper</a></div>
+              </div>
+            </article></div>
+        </div>
+        <div class="pub-year">
+          <h4 class="pub-year-heading">2024</h4>
+          <div class="pub-year-list">
+            <article class="pub-archive-row" id="paper-unknown-domain-inconsistency-minimization-for-domain-generalization">
+              <h5 class="pub-title">Unknown Domain Inconsistency Minimization for Domain Generalization</h5>
+              <p class="pub-authors"><span class="author"><strong>Seungjae Shin</strong><sup>*</sup>,</span> <span class="author">HeeSun Bae<sup>*</sup>,</span> <span class="author">Byeonghu Na,</span> <span class="author">Yoon-Yeong Kim,</span> <span class="author">and Il-Chul Moon</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">ICLR, 2024</p>
+                <div class="pub-links"><a href="https://proceedings.iclr.cc/paper_files/paper/2024/hash/c88d0c9bea6230b518ce71268c8e49e0-Abstract-Conference.html" aria-label="Paper for Unknown Domain Inconsistency Minimization for Domain Generalization">Paper</a><a href="https://github.com/aailabkaist/UDIM" aria-label="Code for Unknown Domain Inconsistency Minimization for Domain Generalization">Code</a></div>
+              </div>
+            </article>
+            <article class="pub-archive-row" id="paper-dirichlet-based-per-sample-weighting-by-transition-matrix-for-noisy-label-learning">
+              <h5 class="pub-title">Dirichlet-based Per-sample Weighting by Transition Matrix for Noisy Label Learning</h5>
+              <p class="pub-authors"><span class="author">HeeSun Bae,</span> <span class="author"><strong>Seungjae Shin</strong>,</span> <span class="author">Byeonghu Na,</span> <span class="author">and Il-Chul Moon</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">ICLR, 2024</p>
+                <div class="pub-links"><a href="https://proceedings.iclr.cc/paper_files/paper/2024/hash/8942209ce80d3994a828b0d6c3ecf1bc-Abstract-Conference.html" aria-label="Paper for Dirichlet-based Per-sample Weighting by Transition Matrix for Noisy Label Learning">Paper</a></div>
+              </div>
+            </article>
+            <article class="pub-archive-row" id="paper-make-prompts-adaptable-bayesian-modeling-for-vision-language-prompt-learning-with-data-dependent-prior">
+              <h5 class="pub-title">Make Prompts Adaptable: Bayesian Modeling for Vision-Language Prompt Learning with Data-Dependent Prior</h5>
+              <p class="pub-authors"><span class="author">Youngjae Cho,</span> <span class="author">HeeSun Bae,</span> <span class="author"><strong>Seungjae Shin</strong>,</span> <span class="author">Yeo Dong Youn,</span> <span class="author">Weonyoung Joo,</span> <span class="author">and Il-Chul Moon</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">AAAI, 2024</p>
+                <div class="pub-links"><a href="https://ojs.aaai.org/index.php/AAAI/article/view/29037" aria-label="Paper for Make Prompts Adaptable: Bayesian Modeling for Vision-Language Prompt Learning with Data-Dependent Prior">Paper</a><a href="https://github.com/youngjae-cho/APP" aria-label="Code for Make Prompts Adaptable: Bayesian Modeling for Vision-Language Prompt Learning with Data-Dependent Prior">Code</a></div>
+              </div>
+            </article>
+            <article class="pub-archive-row" id="paper-dpo-finetuned-large-multi-modal-planner-with-retrieval-augmented-generation-egoplan-challenge-icml-2024">
+              <h5 class="pub-title">DPO-Finetuned Large Multi-Modal Planner with Retrieval-Augmented Generation @ EgoPlan Challenge ICML 2024</h5>
+              <p class="pub-authors"><span class="author">Kwanghyeon Lee,</span> <span class="author">Mina Kang,</span> <span class="author">Hyungho Na,</span> <span class="author">Heesun Bae,</span> <span class="author">Byeonghu Na,</span> <span class="author">Doyun Kwon,</span> <span class="author"><strong>Seungjae Shin</strong>,</span> <span class="author">Yeongmin Kim,</span> <span class="author">Taewoo Kim,</span> <span class="author">Seungmin Yun,</span> <span class="author">and Il-Chul Moon</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">ICML Workshop on Multi-modal Foundation Model Meets Embodied AI, 2024</p>
+                <div class="pub-links"><a href="https://openreview.net/forum?id=pypsPHQCby" aria-label="Paper for DPO-Finetuned Large Multi-Modal Planner with Retrieval-Augmented Generation @ EgoPlan Challenge ICML 2024">Paper</a></div>
+              </div>
+            </article></div>
+        </div>
+        <div class="pub-year">
+          <h4 class="pub-year-heading">2023</h4>
+          <div class="pub-year-list">
+            <article class="pub-archive-row" id="paper-frequency-domain-based-dataset-distillation">
+              <h5 class="pub-title">Frequency Domain-based Dataset Distillation</h5>
+              <p class="pub-authors"><span class="author">Donghyeok Shin<sup>*</sup>,</span> <span class="author"><strong>Seungjae Shin</strong><sup>*</sup>,</span> <span class="author">and Il-Chul Moon</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">NeurIPS, 2023</p>
+                <div class="pub-links"><a href="https://openreview.net/forum?id=NEawU0TgKG" aria-label="Paper for Frequency Domain-based Dataset Distillation">Paper</a><a href="https://github.com/sdh0818/FreD" aria-label="Code for Frequency Domain-based Dataset Distillation">Code</a></div>
+              </div>
+            </article>
+            <article class="pub-archive-row" id="paper-loss-curvature-matching-for-dataset-selection-and-condensation">
+              <h5 class="pub-title">Loss-Curvature Matching for Dataset Selection and Condensation</h5>
+              <p class="pub-authors"><span class="author"><strong>Seungjae Shin</strong><sup>*</sup>,</span> <span class="author">Heesun Bae<sup>*</sup>,</span> <span class="author">Donghyeok Shin,</span> <span class="author">Weonyoung Joo,</span> <span class="author">and Il-Chul Moon</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">AISTATS, 2023</p>
+                <div class="pub-links"><a href="https://proceedings.mlr.press/v206/shin23a.html" aria-label="Paper for Loss-Curvature Matching for Dataset Selection and Condensation">Paper</a><a href="https://github.com/SJShin-AI/LCMat" aria-label="Code for Loss-Curvature Matching for Dataset Selection and Condensation">Code</a></div>
+              </div>
+            </article>
+            <article class="pub-archive-row" id="paper-evaluation-of-optimal-scene-time-interval-for-out-of-hospital-cardiac-arrest-using-a-deep-neural-network">
+              <h5 class="pub-title">Evaluation of Optimal Scene Time Interval for Out-of-hospital Cardiac Arrest Using a Deep Neural Network</h5>
+              <p class="pub-authors"><span class="author"><strong>Seung Jae Shin</strong><sup>*</sup>,</span> <span class="author">Hee Sun Bae<sup>*</sup>,</span> <span class="author">Hyung Jun Moon,</span> <span class="author">Gi Woon Kim,</span> <span class="author">Young Soon Cho,</span> <span class="author">Dong Wook Lee,</span> <span class="author">Dong Kil Jeong,</span> <span class="author">Hyun Joon Kim,</span> <span class="author">and Hyun Jung Lee</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">American Journal of Emergency Medicine, 63:29–37, 2023</p>
+                <div class="pub-links"><a href="https://doi.org/10.1016/j.ajem.2022.10.011" aria-label="Paper for Evaluation of Optimal Scene Time Interval for Out-of-hospital Cardiac Arrest Using a Deep Neural Network">Paper</a></div>
+              </div>
+            </article></div>
+        </div>
+        <div class="pub-year">
+          <h4 class="pub-year-heading">2022</h4>
+          <div class="pub-year-list">
+            <article class="pub-archive-row" id="paper-improving-group-based-robustness-and-calibration-via-ordered-risk-and-confidence-regularization">
+              <h5 class="pub-title">Improving Group-based Robustness and Calibration via Ordered Risk and Confidence Regularization</h5>
+              <p class="pub-authors"><span class="author"><strong>Seungjae Shin</strong>,</span> <span class="author">Byeonghu Na,</span> <span class="author">HeeSun Bae,</span> <span class="author">JoonHo Jang,</span> <span class="author">Hyemi Kim,</span> <span class="author">Kyungwoo Song,</span> <span class="author">Youngjae Cho,</span> <span class="author">and Il-Chul Moon</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">ICML Workshop on Spurious Correlations, Invariance, and Stability (ICML-SCIS), 2022</p>
+                <div class="pub-links"><a href="https://openreview.net/forum?id=okCTFCRavwh" aria-label="Paper for Improving Group-based Robustness and Calibration via Ordered Risk and Confidence Regularization">Paper</a></div>
+              </div>
+            </article>
+            <article class="pub-archive-row" id="paper-from-noisy-prediction-to-true-label-noisy-prediction-calibration-via-generative-model">
+              <h5 class="pub-title">From Noisy Prediction to True Label: Noisy Prediction Calibration via Generative Model</h5>
+              <p class="pub-authors"><span class="author">Heesun Bae<sup>*</sup>,</span> <span class="author"><strong>Seungjae Shin</strong><sup>*</sup>,</span> <span class="author">Byeonghu Na,</span> <span class="author">Joonho Jang,</span> <span class="author">Kyungwoo Song,</span> <span class="author">and Il-Chul Moon</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">ICML, 2022</p>
+                <div class="pub-links"><a href="https://proceedings.mlr.press/v162/bae22a.html" aria-label="Paper for From Noisy Prediction to True Label: Noisy Prediction Calibration via Generative Model">Paper</a><a href="https://github.com/BaeHeeSun/NPC" aria-label="Code for From Noisy Prediction to True Label: Noisy Prediction Calibration via Generative Model">Code</a></div>
+              </div>
+            </article>
+            <article class="pub-archive-row" id="paper-soft-truncation-a-universal-training-technique-of-score-based-diffusion-model-for-high-precision-score-estimation">
+              <h5 class="pub-title">Soft Truncation: A Universal Training Technique of Score-based Diffusion Model for High Precision Score Estimation</h5>
+              <p class="pub-authors"><span class="author">Dongjun Kim,</span> <span class="author"><strong>Seungjae Shin</strong>,</span> <span class="author">Kyungwoo Song,</span> <span class="author">Wanmo Kang,</span> <span class="author">and Il-Chul Moon</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">ICML, 2022</p>
+                <div class="pub-links"><a href="https://proceedings.mlr.press/v162/kim22i.html" aria-label="Paper for Soft Truncation: A Universal Training Technique of Score-based Diffusion Model for High Precision Score Estimation">Paper</a><a href="https://github.com/Kim-Dongjun/Soft-Truncation" aria-label="Code for Soft Truncation: A Universal Training Technique of Score-based Diffusion Model for High Precision Score Estimation">Code</a></div>
+              </div>
+            </article></div>
+        </div>
+        <div class="pub-year">
+          <h4 class="pub-year-heading">2021</h4>
+          <div class="pub-year-list">
+            <article class="pub-archive-row" id="paper-abc-auxiliary-balanced-classifier-for-class-imbalanced-semi-supervised-learning">
+              <h5 class="pub-title">ABC: Auxiliary Balanced Classifier for Class-imbalanced Semi-supervised Learning</h5>
+              <p class="pub-authors"><span class="author">Hyuck Lee,</span> <span class="author"><strong>Seungjae Shin</strong>,</span> <span class="author">and Heeyoung Kim</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">NeurIPS, 2021</p>
+                <div class="pub-links"><a href="https://openreview.net/forum?id=1G6jPa9SKYG" aria-label="Paper for ABC: Auxiliary Balanced Classifier for Class-imbalanced Semi-supervised Learning">Paper</a><a href="https://github.com/LeeHyuck/ABC" aria-label="Code for ABC: Auxiliary Balanced Classifier for Class-imbalanced Semi-supervised Learning">Code</a></div>
+              </div>
+            </article>
+            <article class="pub-archive-row" id="paper-refine-myself-by-teaching-myself-feature-refinement-via-self-knowledge-distillation">
+              <h5 class="pub-title">Refine Myself by Teaching Myself: Feature Refinement via Self-Knowledge Distillation</h5>
+              <p class="pub-authors"><span class="author">Mingi Ji,</span> <span class="author"><strong>Seungjae Shin</strong>,</span> <span class="author">Seunghyun Hwang,</span> <span class="author">Gibeom Park,</span> <span class="author">and Il-Chul Moon</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">CVPR, 2021</p>
+                <div class="pub-links"><a href="https://openaccess.thecvf.com/content/CVPR2021/papers/Ji_Refine_Myself_by_Teaching_Myself_Feature_Refinement_via_Self-Knowledge_Distillation_CVPR_2021_paper.pdf" aria-label="Paper for Refine Myself by Teaching Myself: Feature Refinement via Self-Knowledge Distillation">Paper</a><a href="https://github.com/MingiJi/FRSKD" aria-label="Code for Refine Myself by Teaching Myself: Feature Refinement via Self-Knowledge Distillation">Code</a></div>
+              </div>
+            </article>
+            <article class="pub-archive-row" id="paper-counterfactual-fairness-with-disentangled-causal-effect-variational-autoencoder">
+              <h5 class="pub-title">Counterfactual Fairness with Disentangled Causal Effect Variational Autoencoder</h5>
+              <p class="pub-authors"><span class="author">Hyemi Kim,</span> <span class="author"><strong>Seungjae Shin</strong>,</span> <span class="author">JoonHo Jang,</span> <span class="author">Kyungwoo Song,</span> <span class="author">Weonyoung Joo,</span> <span class="author">Wanmo Kang,</span> <span class="author">and Il-Chul Moon</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">AAAI, 2021</p>
+                <div class="pub-links"><a href="https://ojs.aaai.org/index.php/AAAI/article/view/16990" aria-label="Paper for Counterfactual Fairness with Disentangled Causal Effect Variational Autoencoder">Paper</a></div>
+              </div>
+            </article></div>
+        </div>
+        <div class="pub-year">
+          <h4 class="pub-year-heading">2020</h4>
+          <div class="pub-year-list">
+            <article class="pub-archive-row" id="paper-neutralizing-gender-bias-in-word-embeddings-with-latent-disentanglement-and-counterfactual-generation">
+              <h5 class="pub-title">Neutralizing Gender Bias in Word Embeddings with Latent Disentanglement and Counterfactual Generation</h5>
+              <p class="pub-authors"><span class="author"><strong>Seungjae Shin</strong>,</span> <span class="author">Kyungwoo Song,</span> <span class="author">JoonHo Jang,</span> <span class="author">Hyemi Kim,</span> <span class="author">Weonyoung Joo,</span> <span class="author">and Il-Chul Moon</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">Findings of EMNLP, 2020</p>
+                <div class="pub-links"><a href="https://aclanthology.org/2020.findings-emnlp.280/" aria-label="Paper for Neutralizing Gender Bias in Word Embeddings with Latent Disentanglement and Counterfactual Generation">Paper</a></div>
+              </div>
+            </article>
+            <article class="pub-archive-row" id="paper-bivariate-beta-lstm">
+              <h5 class="pub-title">Bivariate Beta-LSTM</h5>
+              <p class="pub-authors"><span class="author">Kyungwoo Song,</span> <span class="author">JoonHo Jang,</span> <span class="author"><strong>Seungjae Shin</strong>,</span> <span class="author">and Il-Chul Moon</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">AAAI, 2020</p>
+                <div class="pub-links"><a href="https://ojs.aaai.org/index.php/AAAI/article/view/6039" aria-label="Paper for Bivariate Beta-LSTM">Paper</a><a href="https://github.com/gtshs2/BetaLSTM" aria-label="Code for Bivariate Beta-LSTM">Code</a></div>
+              </div>
+            </article>
+            <article class="pub-archive-row" id="paper-fewer-federated-weight-recovery">
+              <h5 class="pub-title">FEWER: Federated Weight Recovery</h5>
+              <p class="pub-authors"><span class="author">Yongjin Shin,</span> <span class="author">Gihun Lee,</span> <span class="author"><strong>Seungjae Shin</strong>,</span> <span class="author">Se-Young Yun,</span> <span class="author">and Il-Chul Moon</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">1st Workshop on Distributed Machine Learning (DistributedML), 2020</p>
+                <div class="pub-links"><a href="https://doi.org/10.1145/3426745.3431335" aria-label="Paper for FEWER: Federated Weight Recovery">Paper</a></div>
+              </div>
+            </article>
+            <article class="pub-archive-row" id="paper-forecasting-the-concentration-of-particulate-matter-in-the-seoul-metropolitan-area-using-a-gaussian-process-model">
+              <h5 class="pub-title">Forecasting the Concentration of Particulate Matter in the Seoul Metropolitan Area Using a Gaussian Process Model</h5>
+              <p class="pub-authors"><span class="author">JoonHo Jang,</span> <span class="author"><strong>Seungjae Shin</strong>,</span> <span class="author">Hyunjin Lee,</span> <span class="author">and Il-Chul Moon</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">Sensors, 20(14):3845, 2020</p>
+                <div class="pub-links"><a href="https://doi.org/10.3390/s20143845" aria-label="Paper for Forecasting the Concentration of Particulate Matter in the Seoul Metropolitan Area Using a Gaussian Process Model">Paper</a></div>
+              </div>
+            </article></div>
+        </div>
+        </section>
+        <section id="preprints" class="pub-panel" aria-labelledby="preprints-heading">
+          <h3 class="pub-panel-heading" id="preprints-heading">Preprints</h3>
+          
+        <div class="pub-year">
+          <h4 class="pub-year-heading">2025</h4>
+          <div class="pub-year-list">
+            <article class="pub-archive-row" id="paper-unifying-block-wise-ptq-and-distillation-based-qat-for-progressive-quantization-toward-2-bit-instruction-tuned-llms">
+              <h5 class="pub-title">Unifying Block-wise PTQ and Distillation-based QAT for Progressive Quantization toward 2-bit Instruction-Tuned LLMs</h5>
+              <p class="pub-authors"><span class="author">Jung Hyun Lee<sup>*</sup>,</span> <span class="author"><strong>Seungjae Shin</strong><sup>*</sup>,</span> <span class="author">Vinnam Kim<sup>*</sup>,</span> <span class="author">Jaeseong You,</span> <span class="author">and An Chen</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">arXiv:2506.09104, 2025</p>
+                <div class="pub-links"><a href="https://arxiv.org/abs/2506.09104" aria-label="Preprint for Unifying Block-wise PTQ and Distillation-based QAT for Progressive Quantization toward 2-bit Instruction-Tuned LLMs">Preprint</a></div>
+              </div>
+            </article></div>
+        </div>
+        <div class="pub-year">
+          <h4 class="pub-year-heading">2021</h4>
+          <div class="pub-year-list">
+            <article class="pub-archive-row" id="paper-neural-posterior-regularization-for-likelihood-free-inference">
+              <h5 class="pub-title">Neural Posterior Regularization for Likelihood-Free Inference</h5>
+              <p class="pub-authors"><span class="author">Dongjun Kim,</span> <span class="author">Kyungwoo Song,</span> <span class="author"><strong>Seungjae Shin</strong>,</span> <span class="author">Wanmo Kang,</span> <span class="author">Il-Chul Moon,</span> <span class="author">and Weonyoung Joo</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">arXiv:2102.07770, 2021 (revised 2022)</p>
+                <div class="pub-links"><a href="https://arxiv.org/abs/2102.07770" aria-label="Preprint for Neural Posterior Regularization for Likelihood-Free Inference">Preprint</a></div>
+              </div>
+            </article></div>
+        </div>
+        <div class="pub-year">
+          <h4 class="pub-year-heading">2020</h4>
+          <div class="pub-year-list">
+            <article class="pub-archive-row" id="paper-adversarial-likelihood-free-inference-on-black-box-generator">
+              <h5 class="pub-title">Adversarial Likelihood-Free Inference on Black-Box Generator</h5>
+              <p class="pub-authors"><span class="author">Dongjun Kim,</span> <span class="author">Weonyoung Joo,</span> <span class="author"><strong>Seungjae Shin</strong>,</span> <span class="author">Kyungwoo Song,</span> <span class="author">and Il-Chul Moon</span></p>
+              <div class="pub-archive-meta">
+                <p class="pub-venue">arXiv:2004.05803, 2020</p>
+                <div class="pub-links"><a href="https://arxiv.org/abs/2004.05803" aria-label="Preprint for Adversarial Likelihood-Free Inference on Black-Box Generator">Preprint</a></div>
+              </div>
+            </article></div>
+        </div>
+        </section>
+      </div>
+    </section>
+    <section class="cv-block" id="background" aria-labelledby="background-heading">
+      <div class="wrap">
+        <h2 id="background-heading" class="section-title">Background</h2>
+        <div class="cv-columns">
+          <section><h3 class="small-heading">Experience</h3><article class="career"><header><h4>Qualcomm AI Research</h4></header>
+            <div class="positions">
+              <p><span>Staff Research Engineer</span> <span class="date"><time datetime="2026-12">Dec 2026</time>–present</span></p>
+              <p><span>Senior Research Engineer</span> <span class="date"><time datetime="2024-10">Oct 2024</time>–<time datetime="2026-11">Nov 2026</time></span></p>
+            </div></article><article class="career"><header><h4>Gauss Labs</h4><span class="date">Jul–Sep 2024</span></header><p>Applied Scientist</p><p class="detail">Virtual metrology for semiconductor manufacturing.</p></article></section>
+          <section><h3 class="small-heading">Education</h3><article class="career">
+            <header><h4>KAIST</h4></header>
+            <p>Industrial and Systems Engineering</p>
+            <div class="positions degrees">
+              <p><span>Ph.D.</span> <span class="date">2020–2024</span></p>
+              <p><span>M.S.</span> <span class="date">2018–2020</span></p>
+              <p><span>B.S.</span> <span class="date">2013–2018</span></p>
+            </div>
+            <p class="detail">Graduate advisor · Prof. Il-Chul Moon</p>
+          </article><article class="career"><header><h4>National University of Singapore</h4><span class="date">Jan–May 2017</span></header><p>Visiting Student in Electrical and Computer Engineering</p></article></section>
+        </div>
+      </div>
+    </section>
+    <section class="patent-block wrap" id="patents" aria-labelledby="patents-heading">
+      <h2 id="patents-heading" class="section-title">Selected patents</h2>
+      <div class="patents"><article class="patent"><p class="patent-status">Published U.S. patent application, 2026</p><h3>Weight sorting quantization error reduction</h3><p>Reorders weights by their sensitivity to quantization so that selected weights can be corrected together.</p><a href="https://patents.google.com/patent/US20260278456A1/en">US 2026/0278456 A1</a></article><article class="patent"><p class="patent-status">Published U.S. patent application, 2026</p><h3>Rotary positional embedding fused general matrix multiplication kernel</h3><p>Applies rotary position embeddings in the matrix multiplication kernel while the output is still in local memory.</p><a href="https://patents.google.com/patent/US20260211971A1/en">US 2026/0211971 A1</a></article><article class="patent"><p class="patent-status">Granted Korean patent, 2026</p><h3>Loss-curvature matching for dataset selection and condensation</h3><p>Selects or synthesizes training examples by matching the loss curvature of the reduced dataset to that of the original dataset.</p><a href="https://patents.google.com/patent/KR102973460B1/en">KR 10-2973460 B1</a></article></div>
+    </section>
+    <section class="activity-block" id="activities" aria-labelledby="activities-heading">
+      <div class="wrap">
+        <h2 class="section-title" id="activities-heading">Honors &amp; service</h2>
+        <div class="cv-columns">
+          <section><h3 class="small-heading">Honors &amp; awards</h3><ul class="awards"><li><div><span class="award-title">Qualcomm Innovation Fellowship Korea</span><small>Winner in both years</small></div><span class="date">2022 &amp; 2023</span></li><li><div><span class="award-title">Korean Software Congress</span><small>Best Paper Award (Junior)</small></div><span class="date">2017</span></li><li><div><span class="award-title">KAIST Invention Award</span><small>1st Prize</small></div><span class="date">2017</span></li><li><div><span class="award-title">KAIST Honor Student Scholarship</span></div><span class="date">2016</span></li><li><div><span class="award-title">KAIST Dean’s List</span></div><span class="date">2014</span></li></ul></section>
+          <section class="service"><h3 class="small-heading">Academic activities</h3><h4>Peer review</h4><p>Reviewer for NeurIPS, ICML, ICLR, CVPR, EMNLP, and ACL.</p></section>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><a href="#profile">Back to top</a></footer>
+  <script src="assets/site.js"></script>
+</body>
+</html>
