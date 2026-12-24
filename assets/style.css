@@ -57,7 +57,7 @@ button { appearance: none; color: inherit; font: inherit; cursor: pointer; backg
 .identity h1 { font: 400 var(--name-size)/1.18 var(--serif); letter-spacing: -.02em; margin-bottom: .625rem; }
 .affiliation { font-size: var(--body-size); line-height: 1.5; color: var(--muted); }
 .affiliation .role { font-weight: 500; color: var(--ink); }
-.contact, .pub-links { display: flex; align-items: baseline; flex-wrap: wrap; gap: .375rem 1rem; }
+.contact, .pub-links, .patent-links { display: flex; align-items: baseline; flex-wrap: wrap; gap: .375rem 1rem; }
 .contact { margin-top: .875rem; }
 .contact a, .pub-links a, .patent a, footer a { font-size: var(--small-size); font-weight: 500; }
 .bio h2, .small-heading {
@@ -155,14 +155,14 @@ button { appearance: none; color: inherit; font: inherit; cursor: pointer; backg
   .positions:not(.degrees) p { margin-top: .625rem; }
   .positions:not(.degrees) .date { flex-basis: 100%; }
 }
-.patents { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 0 var(--gutter); }
+.patents { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: var(--row-space) var(--gutter); }
 .patent { display: flex; flex-direction: column; align-items: start; border-top: 1px solid var(--line); padding-top: 1.125rem; }
 .patent .patent-status { color: var(--muted); font-size: var(--note-size); }
 .patent h3 { margin: .5rem 0 .625rem; }
-.patent a { display: inline-block; margin-top: auto; padding-top: .875rem; }
+.patent-links { margin-top: auto; padding-top: .875rem; }
 @supports (grid-template-rows: subgrid) {
-  .patent { display: grid; grid-row: span 4; grid-template-rows: subgrid; justify-items: start; }
-  .patent a { margin-top: 0; }
+  .patent { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; justify-items: start; }
+  .patent-links { margin-top: 0; }
 }
 .awards { padding: 0; list-style: none; }
 .awards li { border-bottom: 1px solid var(--fine); padding-block: .875rem; }
@@ -173,10 +173,10 @@ footer { display: flex; justify-content: flex-end; align-items: center; min-heig
 
 /* Adapt each column to the space its text needs. */
 @media (max-width: 56rem) {
-  .patents { grid-template-columns: minmax(0, 1fr); }
+  .patents { grid-template-columns: minmax(0, 1fr); row-gap: 0; }
   .patent { display: block; grid-row: auto; padding-block: 1.25rem; }
   .patent:last-child { padding-bottom: 0; }
-  .patent a { padding-top: .625rem; }
+  .patent-links { padding-top: .625rem; }
   .patent h3 { margin-block: .375rem; }
 }
 @media (max-width: 49rem) {
